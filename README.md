@@ -1,22 +1,26 @@
-# Portfolio Quest Journey
+# Reyhan Mikola Ansori – Portfolio
 
-An RPG-inspired portfolio website. Click anywhere to open the compass menu and explore my background, skills, projects and contact details.
+An RPG-inspired portfolio website. The landing screen works like a game HUD:
+click anywhere to open the compass menu and explore my background, skills,
+projects and contact details.
 
-**Live site:** https://reyhan-mikola-ansori-portofolio-jou.vercel.app
+**Live site:** _add link after deploying_
 
 ## Built with
+- HTML, CSS and vanilla JavaScript (no frameworks or build step)
+- Canvas for the animated background
+- SVG for the skill tree
 
-- HTML, CSS and JavaScript
-- Canvas (animated background) and SVG (skill tree)
-- Deployed on Vercel
+## Project structure
+```
+index.html
+css/style.css
+js/skills.js        skill tree content
+js/scene.js         background animation and compass
+js/skill-tree.js    draws the skill tree
+js/menu.js          menu and window navigation
+assets/             photos, logos and icons
+```
 
-## Run locally
-
-Open the `portfolio-website` folder in VS Code and run `index.html` with the Live Server extension.
-
-## Contact
-
-**Reyhan Mikola Ansori** – Computer Science student at BINUS University
-
-- reyhan.ansori@binus.ac.id
-- [LinkedIn](https://www.linkedin.com/in/reyhan-mikola-ansori)
+## Running locally
+Open `index.html` with a local server (for example the Live Server extension in VS Code).
